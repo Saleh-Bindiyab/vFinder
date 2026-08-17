@@ -1,0 +1,4 @@
+# Place YOLO model weights here (.pt, .onnx, .engine).
+# Files are git-ignored. Download from Ultralytics:
+#   from ultralytics import YOLO
+#   YOLO("yolov8n.pt")  # downloads automatically on first use

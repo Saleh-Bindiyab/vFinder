@@ -1,0 +1,8 @@
+# =============================================================================
+# vFinder — pytest configuration
+# =============================================================================
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+# Add the monorepo root to sys.path so 'vision' package is importable
+pythonpath = ["..", "."]

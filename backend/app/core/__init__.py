@@ -1,0 +1,1 @@
+"""vFinder core package."""
