@@ -173,34 +173,26 @@ pytest tests/ -v
 docker compose up --build
 ```
 
-## Current Milestone
+## Milestones Status
 
-**Milestone 1 — Project Foundation & Architecture** ✅
-
-- Project structure created
-- Backend skeleton (FastAPI)
-- Frontend skeleton (React + TypeScript + Vite + Tailwind)
-- PostgreSQL configured via Docker Compose
-- Health check endpoint working
-- Basic tests passing
-- Documentation created
+- **Milestone 1 — Project Foundation & Architecture** ✅
+- **Milestone 2 — OpenCV Video Processing** ✅
+- **Milestone 3 — YOLO Vehicle Detection** ✅
+- **Milestone 4 — ByteTrack Vehicle Tracking** ✅
+- **Milestone 5 — Parking Zone Mapping** ✅
+- **Milestone 6 — PostgreSQL Full Schema** ✅
+- **Milestone 7 — Parking Session Management** ✅
+- **Milestone 8 — ANPR / OCR Integration** ✅
+- **Milestone 9 — FastAPI REST API (Full CRUD)** ✅
+- **Milestone 10 — React Frontend (Complete)** ✅
+- **Milestone 11 — Real-time WebSocket Monitoring** ✅
+- **Milestone 12 — Parking Map & Location UI** ✅
+- **Milestone 13 — Testing & Evaluation** ✅
 
 ## Upcoming Milestones
 
 | Milestone | Description |
 |-----------|-------------|
-| 2 | OpenCV video processing |
-| 3 | YOLO vehicle detection |
-| 4 | ByteTrack vehicle tracking |
-| 5 | Parking zone mapping |
-| 6 | PostgreSQL full schema |
-| 7 | Parking session management |
-| 8 | ANPR / OCR integration |
-| 9 | Full FastAPI REST API |
-| 10 | React frontend (complete) |
-| 11 | Real-time WebSocket monitoring |
-| 12 | Parking map & vehicle location UI |
-| 13 | Testing and evaluation |
 | 14 | Dockerization |
 | 15 | Final deployment and documentation |
 

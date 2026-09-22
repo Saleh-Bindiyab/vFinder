@@ -1,13 +1,20 @@
 """
-vFinder — ORM Models Package
-==============================
-Database models will be added here in Milestone 6 after the
-computer-vision pipeline requirements are finalised.
-
-Planned models:
-  - Vehicle
-  - Camera
-  - ParkingZone
-  - ParkingSession
-  - TrackingEvent
+vFinder — ORM Models Package (Milestone 6)
+===========================================
+Database models defining the schema for cameras, parking zones, vehicles,
+parking sessions, and tracking events.
 """
+
+from app.models.camera import Camera
+from app.models.event import TrackingEvent
+from app.models.session import ParkingSession
+from app.models.vehicle import Vehicle
+from app.models.zone import ParkingZone
+
+__all__ = [
+    "Camera",
+    "ParkingZone",
+    "Vehicle",
+    "ParkingSession",
+    "TrackingEvent",
+]

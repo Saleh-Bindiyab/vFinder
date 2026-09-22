@@ -1,4 +1,5 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import Button from "../components/ui/Button";
 
 // ── Sub-components ────────────────────────────────────────────────────────────
@@ -35,6 +36,7 @@ const StatCard: React.FC<{ value: string; label: string }> = ({
 // ── Main Landing Page ─────────────────────────────────────────────────────────
 
 const LandingPage: React.FC = () => {
+  const navigate = useNavigate();
   return (
     <div className="min-h-screen bg-hero-gradient relative overflow-hidden flex flex-col">
       {/* ── Background orbs ───────────────────────────────────────────────── */}
@@ -134,10 +136,7 @@ const LandingPage: React.FC = () => {
             variant="primary"
             size="lg"
             fullWidth
-            onClick={() => {
-              /* Milestone 10: navigate to /find */
-              alert("Vehicle search coming in Milestone 10!");
-            }}
+            onClick={() => navigate("/find")}
           >
             <svg
               viewBox="0 0 24 24"
@@ -159,10 +158,7 @@ const LandingPage: React.FC = () => {
             variant="secondary"
             size="lg"
             fullWidth
-            onClick={() => {
-              /* Milestone 10: navigate to /admin */
-              alert("Admin dashboard coming in Milestone 10!");
-            }}
+            onClick={() => navigate("/admin")}
           >
             <svg
               viewBox="0 0 24 24"
@@ -192,7 +188,7 @@ const LandingPage: React.FC = () => {
       {/* ── Footer ────────────────────────────────────────────────────────── */}
       <footer className="relative z-10 text-center py-6 text-slate-600 text-sm">
         <p>
-          vFinder &mdash; Vehicle Detection and Tracking System &mdash; Milestone 1
+          vFinder &mdash; Vehicle Detection and Tracking System &mdash; Milestone 10
         </p>
       </footer>
     </div>

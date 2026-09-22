@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-08-31 00:36:10",
+  "geometry_point_in_polygon": {
+    "iterations": 100000,
+    "total_time_sec": 0.6384,
+    "ops_per_sec": 156649.63,
+    "avg_latency_us": 6.384
+  },
+  "bounding_box_iou": {
+    "iterations": 500000,
+    "total_time_sec": 12.7017,
+    "ops_per_sec": 39364.96,
+    "avg_latency_us": 25.403
+  },
+  "bytetrack_tracking": {
+    "frames_processed": 500,
+    "total_time_sec": 0.2696,
+    "tracking_fps": 1854.78,
+    "total_tracks_created": 3,
+    "expected_tracks": 3,
+    "id_persistence_rate_pct": 100.0
+  },
+  "zone_mapper": {
+    "tracks_evaluated": 1000,
+    "successfully_assigned": 1000,
+    "total_time_sec": 0.0162,
+    "mapping_throughput_tracks_per_sec": 61911.8
+  },
+  "summary": {
+    "overall_status": "PASSED",
+    "vision_pipeline_fps": 1854.78,
+    "id_persistence_pct": 100.0
+  }
+}

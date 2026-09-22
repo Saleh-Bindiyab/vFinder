@@ -69,6 +69,10 @@ def create_application() -> FastAPI:
     # ── Routers ───────────────────────────────────────────────────────────────
     application.include_router(api_router, prefix="/api")
 
+    # Mount WebSocket router at the root level (so path is /ws/monitor)
+    from app.api.endpoints.websocket import router as ws_router
+    application.include_router(ws_router)
+
     return application
 
 

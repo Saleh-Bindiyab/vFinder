@@ -17,13 +17,22 @@ from app.core.config import settings
 logger = logging.getLogger(__name__)
 
 # ── Engine ────────────────────────────────────────────────────────────────────
+# ── Engine ────────────────────────────────────────────────────────────────────
+_db_url = settings.DATABASE_URL
+_is_sqlite = _db_url.startswith("sqlite")
+_pool_kwargs = (
+    {}
+    if _is_sqlite
+    else {
+        "pool_size": 5,
+        "max_overflow": 10,
+    }
+)
 engine = create_engine(
-    settings.DATABASE_URL,
-    # Connection pool settings — tune in production
-    pool_size=5,
-    max_overflow=10,
-    pool_pre_ping=True,  # Recycles stale connections automatically
+    _db_url,
+    pool_pre_ping=not _is_sqlite,  # SQLite doesn't support pre-ping
     echo=settings.APP_ENV == "development",
+    **_pool_kwargs,
 )
 
 # ── Session factory ────────────────────────────────────────────────────────────

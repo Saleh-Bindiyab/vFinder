@@ -1,0 +1,72 @@
+{
+  "zones": [
+    {
+      "zone_id": "zone_a1",
+      "name": "Zone A - Slot 1 (Standard)",
+      "polygon": [
+        [100.0, 300.0],
+        [300.0, 300.0],
+        [320.0, 500.0],
+        [80.0, 500.0]
+      ],
+      "camera_id": "cam_01",
+      "capacity": 1,
+      "zone_type": "standard",
+      "metadata": {
+        "floor": 1,
+        "section": "A"
+      }
+    },
+    {
+      "zone_id": "zone_a2",
+      "name": "Zone A - Slot 2 (Standard)",
+      "polygon": [
+        [350.0, 300.0],
+        [550.0, 300.0],
+        [570.0, 500.0],
+        [330.0, 500.0]
+      ],
+      "camera_id": "cam_01",
+      "capacity": 1,
+      "zone_type": "standard",
+      "metadata": {
+        "floor": 1,
+        "section": "A"
+      }
+    },
+    {
+      "zone_id": "zone_ev1",
+      "name": "Zone EV - Fast Charging",
+      "polygon": [
+        [600.0, 300.0],
+        [800.0, 300.0],
+        [820.0, 500.0],
+        [580.0, 500.0]
+      ],
+      "camera_id": "cam_01",
+      "capacity": 1,
+      "zone_type": "ev",
+      "metadata": {
+        "charger_type": "DC Fast 50kW",
+        "floor": 1
+      }
+    },
+    {
+      "zone_id": "zone_b1_cam2",
+      "name": "Zone B - West Wing Slot 1",
+      "polygon": [
+        [150.0, 200.0],
+        [400.0, 200.0],
+        [420.0, 450.0],
+        [130.0, 450.0]
+      ],
+      "camera_id": "cam_02",
+      "capacity": 1,
+      "zone_type": "handicap",
+      "metadata": {
+        "floor": 1,
+        "section": "B"
+      }
+    }
+  ]
+}
